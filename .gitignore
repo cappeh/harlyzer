@@ -1,0 +1,3 @@
+.idea
+Makefile# Added by goreleaser init:
+dist/
